@@ -23,19 +23,70 @@
 
 ---
 
-### 👋 Hey, I'm Yoni
+<p align="center"><sub>ROCK &amp; TAR · ROCKANDTAR.COM</sub></p>
 
-I like turning ideas into things that actually work.
+<h2 align="center">We build applications &amp; websites <i>that do the heavy lifting.</i></h2>
 
-- 🎓 **Computer Science, AI focus** @ Georgia State University
-- 🤖 Exploring machine learning, LLMs, and building with AI
-- 🛠️ Making my own tools — portfolio engines, desktop utilities, video generators
-- ✈️ Working toward my **Private Pilot License**
-- 🌍 Français · English · Darija · עברית
+<p align="center">
+  Custom software, APIs, and SEO-friendly websites for businesses that want technology built to last.<br/>
+  It started with Asphalt OS for the paving industry, and now we build for other clients too.
+</p>
+
+<p align="center">
+  <a href="https://rockandtar.com"><b>Start a project →</b></a> &nbsp;·&nbsp; <a href="https://get.asphaltos.io"><b>See our products</b></a>
+</p>
 
 ---
 
-### 🛠️ Stack
+#### SERVICES
+### What we build
+
+| | |
+|---|---|
+| ⚙️ **Custom applications** | Web apps, CRMs, dashboards |
+| 🔌 **APIs & integrations** | REST APIs, docs, integrations |
+| 🌐 **Business websites** | Design, build, hosting |
+| 🔍 **SEO** | Technical SEO, local search |
+
+---
+
+#### PRODUCTS
+### Software we build and run ourselves
+
+| Product | What it is |
+|---|---|
+| 🛣️ **[Asphalt OS](https://get.asphaltos.io)** | All-in-one operating system for asphalt and paving companies: CRM, estimating, fleet, and payroll in one app. Docs at [wiki.asphaltos.io](https://wiki.asphaltos.io) |
+| 🛰️ **Satellite Takeoff Engine** | Measures driveways and parking lots from satellite imagery. Also available as a standalone API |
+| 💨 **Blowerbase** | In the works. Inquiries via [rockandtar.com](https://rockandtar.com) |
+
+---
+
+#### WEBSITES
+### Sites built to be found
+
+| Site | What it is |
+|---|---|
+| 🌐 **[Biran Paving Group](https://biranpaving.com)** | Cinematic, scroll-driven redesign for an asphalt company, deployed on Vercel |
+| 📸 **[Photography Portfolio](https://yoniouak.com)** | Multi-year portfolio with automatic EXIF reading, folder-based galleries, private client pages, Pantone Color of the Year themes |
+
+---
+
+#### PROCESS
+### From first call to launch
+
+**1 · Scope** &nbsp;→&nbsp; **2 · Build** &nbsp;→&nbsp; **3 · Launch** &nbsp;→&nbsp; **4 · Grow**
+
+---
+
+#### ABOUT
+### 👋 Hey, I'm Yoni
+
+I co-founded **[Rock and Tar](https://rockandtar.com)** with Ben Biran (COO). I like turning ideas into things that actually work.
+
+- 🎓 **Computer Science, AI focus** @ Georgia State University
+- 🤖 Exploring machine learning, LLMs, and building with AI
+- ✈️ Working toward my **Private Pilot License**
+- 🌍 Français · English · Darija · עברית
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,react,js,ts,html,css,tailwind,nodejs,aws,vercel,git,github,vscode&perline=13" />
@@ -43,18 +94,18 @@ I like turning ideas into things that actually work.
 
 ---
 
-### 🚧 What I'm building
+#### SIDE PROJECTS
+### Tools I make for myself
 
 | Project | What it is |
 |---|---|
-| 🛣️ **[Asphalt OS](https://get.asphaltos.io)** | All-in-one enterprise software for asphalt and paving companies: CRM, estimating, fleet, and payroll in one app. Also [wiki.asphaltos.io](https://wiki.asphaltos.io) |
+| 🗺️ **Codebase Visualizer** | Next.js + Tailwind app that turns any GitHub repo into an AI-generated, clickable architecture diagram. Private repos, PNG and Mermaid export, retro 8-bit CRT look |
 | 🔐 **Security Audit** | I'm working on a security audit project |
 | 🎨 **Design Lab** | I'm working on Design Lab |
-| 📸 **[Photography Portfolio](https://yoniouak.com)** | Multi-year portfolio with automatic EXIF reading, folder-based galleries, private client pages, Pantone Color of the Year themes |
 | 🎮 **GTA VI-Style HUD Generator** | Browser tool that renders a tilted 3D minimap + HUD over real-world routes, exported to video |
 | 💾 **PC Setup Downloader** | Windows app that batch-downloads every driver and app installer straight from vendor sites for a fresh build |
 | 🥗 **Nutrition Dashboard** | React dashboard for meal planning, macros, and grocery pricing |
-| 🛩️ **Pegasus** | Aviation roleplay project — French marketing site plus fixed-wing & helicopter training manuals built on real ICAO/EASA content |
+| 🛩️ **Pegasus** | Aviation roleplay project: French marketing site plus fixed-wing & helicopter training manuals built on real ICAO/EASA content |
 
 ---
 
@@ -68,6 +119,13 @@ I like turning ideas into things that actually work.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=yoniouakpic-web&hide_border=true&background=0a0a0a&ring=FFC400&fire=FFC400&currStreakLabel=FFC400&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=888888" />
 </p>
+
+---
+
+#### CONTACT
+### 📬 Let's talk
+
+Start a project at **[rockandtar.com](https://rockandtar.com)**.
 
 ---
 
