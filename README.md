@@ -5,20 +5,21 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1000&color=FFC400&center=true&vCenter=true&width=780&height=40&lines=Computer+Science+student+focused+on+AI;Building+tools+I+actually+use;Pilot+in+training+%E2%9C%88%EF%B8%8F;Code+%E2%80%A2+Cameras+%E2%80%A2+Cockpits" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1000&color=A1A4A5&center=true&vCenter=true&width=780&height=40&lines=Computer+Science+student+focused+on+AI;Building+tools+I+actually+use;Pilot+in+training+%E2%9C%88%EF%B8%8F;Code+%E2%80%A2+Cameras+%E2%80%A2+Cockpits" alt="typing" />
   </a>
 </p>
 
 <p align="center">
+  <a href="https://rockandtar.com"><img src="assets/btn-rock-and-tar.svg" alt="Rock and Tar" /></a>
   <a href="https://get.asphaltos.io"><img src="assets/btn-asphalt-os.svg" alt="Asphalt OS" /></a>
   <a href="https://get.asphaltos.io"><img src="assets/btn-get-asphalt.svg" alt="Try the demo" /></a>
   <a href="https://yoniouak.com"><img src="assets/btn-portfolio.svg" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Atlanta,_GA-0a0a0a?style=for-the-badge&logo=googlemaps&logoColor=FFC400" />
-  <img src="https://img.shields.io/badge/CS_%2B_AI-0a0a0a?style=for-the-badge&logo=openai&logoColor=FFC400" />
-  <img src="https://komarev.com/ghpvc/?username=yoniouakpic-web&style=for-the-badge&color=FFC400&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/Atlanta,_GA-000000?style=for-the-badge&logo=googlemaps&logoColor=FCFDFF" />
+  <img src="https://img.shields.io/badge/CS_%2B_AI-000000?style=for-the-badge&logo=openai&logoColor=FCFDFF" />
+  <img src="https://komarev.com/ghpvc/?username=yoniouakpic-web&style=for-the-badge&color=FCFDFF&label=PROFILE+VIEWS" />
 </p>
 
 ---
@@ -112,12 +113,12 @@ I co-founded **[Rock and Tar](https://rockandtar.com)** with Ben Biran (COO). I 
 ### 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yoniouakpic-web&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=FFC400&icon_color=FFC400&text_color=ffffff&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoniouakpic-web&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=FFC400&text_color=ffffff" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yoniouakpic-web&show_icons=true&hide_border=true&bg_color=000000&title_color=FCFDFF&icon_color=A1A4A5&text_color=FCFDFF&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoniouakpic-web&layout=compact&hide_border=true&bg_color=000000&title_color=FCFDFF&text_color=FCFDFF" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yoniouakpic-web&hide_border=true&background=0a0a0a&ring=FFC400&fire=FFC400&currStreakLabel=FFC400&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=888888" />
+  <img src="https://streak-stats.demolab.com?user=yoniouakpic-web&hide_border=true&background=000000&ring=FCFDFF&fire=FCFDFF&currStreakLabel=FCFDFF&sideLabels=A1A4A5&currStreakNum=FCFDFF&sideNums=A1A4A5&dates=585959" />
 </p>
 
 ---
@@ -136,5 +137,5 @@ Start a project at **[rockandtar.com](https://rockandtar.com)**.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FFC400,40:4a3a00,100:0a0a0a&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:585959,40:1E1E1F,100:000000&section=footer" />
 </p>
