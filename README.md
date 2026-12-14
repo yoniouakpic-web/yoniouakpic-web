@@ -131,7 +131,7 @@ Start a project at **[rockandtar.com](https://rockandtar.com)**.
 
 ### 🎯 Off the clock
 
-📷 Photography · ✈️ Flight Sim · 🚀 Kerbal Space Program · ⛏️ Minecraft · 🖥️ PC builds · 🏙️ Cities & cold weather · 🐈 Meuh, the cat
+📷 Photography · ✈️ Flight Sim · 🚀 Kerbal Space Program · ⛏️ Minecraft · 🖥️ PC builds · 🏙️ Cities & cold weather · Rocco, the dawg
 
 ---
 
