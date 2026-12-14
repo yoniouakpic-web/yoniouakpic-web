@@ -47,7 +47,7 @@ I like turning ideas into things that actually work.
 
 | Project | What it is |
 |---|---|
-| 🛣️ **[Asphalt OS](https://asphaltos.io)** | All-in-one enterprise software for asphalt and paving companies: CRM, estimating, fleet, and payroll in one app. Also [get.asphaltos.io](https://get.asphaltos.io) and [wiki.asphaltos.io](https://wiki.asphaltos.io) |
+| 🛣️ **[Asphalt OS](https://get.asphaltos.io)** | All-in-one enterprise software for asphalt and paving companies: CRM, estimating, fleet, and payroll in one app. Also [wiki.asphaltos.io](https://wiki.asphaltos.io) |
 | 🔐 **Security Audit** | I'm working on a security audit project |
 | 🎨 **Design Lab** | I'm working on Design Lab |
 | 📸 **[Photography Portfolio](https://yoniouak.com)** | Multi-year portfolio with automatic EXIF reading, folder-based galleries, private client pages, Pantone Color of the Year themes |
