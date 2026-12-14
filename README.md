@@ -48,6 +48,9 @@ I like turning ideas into things that actually work.
 | Project | What it is |
 |---|---|
 | 🛣️ **[Asphalt OS](https://get.asphaltos.io)** | All-in-one enterprise software for asphalt and paving companies: CRM, estimating, fleet, and payroll in one app. Also [wiki.asphaltos.io](https://wiki.asphaltos.io) |
+| 🗺️ **Codebase Visualizer** | Web app (Next.js + Tailwind) that turns any GitHub repo into an AI-generated, clickable architecture diagram — private repos supported, PNG and Mermaid export, retro 8-bit CRT look |
+| 🌐 **[Biran Paving Group](https://biranpaving.com)** | Client website for an asphalt company: a cinematic, scroll-driven redesign of their existing site, deployed on Vercel |
+| 🚗 **[SCG Autos](https://scgautos.com)** | Website work for scgautos.com |
 | 🔐 **Security Audit** | I'm working on a security audit project |
 | 🎨 **Design Lab** | I'm working on Design Lab |
 | 📸 **[Photography Portfolio](https://yoniouak.com)** | Multi-year portfolio with automatic EXIF reading, folder-based galleries, private client pages, Pantone Color of the Year themes |
